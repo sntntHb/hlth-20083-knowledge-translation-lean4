@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20083: HLTH-20083: Formal Knowledge-Translation & Health-Systems Theory (A 15th Grand Challenge, Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20083</strong> (Tikki Pang, Muir Gray, and Tim Evans, <em>A 15th grand challenge for global public health</em>, <em>The Lancet</em> *<em>367</em>*, 2006, DOI: 10.1016/s0140-6736(06)68050-1). It formalizes idealized mathematical structures related to <strong>HLTH-20083: Formal Knowledge-Translation &amp; Health-Systems Theory (A 15th Grand Challenge, Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>know_do_gap_marginal_return</code> (know do gap marginal return) establishes <code>(T + dT) · U &lt; T · (U + dU) ↔ U · dT &lt; T · dU</code>; (2) <code>evidence_synthesis_variance_collapse</code> (evidence synthesis variance collapse) establishes <code>s2 − s2 / k = (s2 · (k − 1)) / k ∧ s2 / k &lt; s2</code>; (3) <code>health_system_bottleneck_min_ceiling</code> (health system bottleneck min ceiling) establishes <code>0 &lt; t − d ∧ (∀ c : K, c ≤ d → c &lt; t)</code>; (4) <code>discovery_vs_delivery_sos_optimum</code> (discovery vs delivery sos optimum) establishes <code>knowDoBurden a b xD xK − ((a + b) · (a + b)) / B = ((a · xK − b · xD) · (a · xK − b · xD)) / (B · xD · xK) ∧ ((a + b) · (a + b)) / B ≤ knowDoBurden a b xD xK</code>.</p><p>All proofs are machine-checked in <code>KnowledgeTranslationResolution.lean</code> (1,179 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20083-knowledge-translation-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "knowledge",
+    "translation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/s0140-6736(06",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

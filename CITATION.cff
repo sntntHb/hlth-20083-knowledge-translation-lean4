@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20083: Closing the Know-Do Gap, Evidence Synthesis, Delivery Bottlenecks, and Global Health R&D-Systems Optimality"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20083: HLTH-20083: Formal Knowledge-Translation & Health-Systems Theory (A 15th Grand Challenge, Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20083-knowledge-translation-lean4"
 doi: "10.5281/zenodo.25469149"
 license: MIT
